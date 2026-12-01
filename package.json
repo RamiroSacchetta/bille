@@ -9,6 +9,6 @@
     "bd:estado": "supabase status"
   },
   "devDependencies": {
-    "supabase": "2.122.0"
+    "supabase": "3.4.0"
   }
 }
